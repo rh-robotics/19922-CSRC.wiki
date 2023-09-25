@@ -62,7 +62,7 @@ The name that will appear on the driver station's "OpMode list" is defined by th
 
 As shown, the current OpMode will NOT appear on the driver station's OpMode list because of the `@Disabled` annotation which has been included. This line can simply be deleted, or commented out, to make the OpMode visible.
 
-## **Advanced:** Multi-Team App management:  Cloning the TeamCode Module
+## Multi-Team App Management
 
 In some situations, you have multiple teams in your club and you want them to all share a common code organization, with each being able to *see* the others code but each having their own team module with their own code that they maintain themselves.
 
