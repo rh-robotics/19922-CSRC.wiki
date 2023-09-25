@@ -1,12 +1,10 @@
-# TeamCode
-
 This wiki page is dedicated to the organization and management of TeamCode as a whole.
 
-## The package
+# The package
 
 This package, `org.firstinspires.ftc.teamcode` (found [here](https://github.com/rh-robotics/19922-CSRC/tree/master/TeamCode/src/main/java/org/firstinspires/ftc/teamcode)), is the place where you will write/paste the code for your team's robot controller App. This module is currently empty (a clean slate) but the process for adding OpModes is straightforward.
 
-## Creating your own OpModes
+# Creating your own OpModes
 
 The easiest way to create your own OpMode is to copy a Sample OpMode and make it your own.
 
@@ -16,7 +14,7 @@ Expand the following tree elements:
 
 1. `FtcRobotController/java/org.firstinspires.ftc.robotcontroller/external/samples`
 
-### Naming of Samples
+## Naming of Samples
 
 To gain a better understanding of how the samples are organized, and how to interpret the naming system, it will help to understand the conventions that were used during their creation.
 
@@ -62,7 +60,7 @@ The name that will appear on the driver station's "OpMode list" is defined by th
 
 As shown, the current OpMode will NOT appear on the driver station's OpMode list because of the `@Disabled` annotation which has been included. This line can simply be deleted, or commented out, to make the OpMode visible.
 
-## Multi-Team App Management
+# Multi-Team App Management
 
 In some situations, you have multiple teams in your club and you want them to all share a common code organization, with each being able to *see* the others code but each having their own team module with their own code that they maintain themselves.
 
