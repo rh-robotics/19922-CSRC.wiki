@@ -1,10 +1,10 @@
 This wiki page is dedicated to the organization and management of TeamCode as a whole.
 
-# The package
+# The Package
 
 This package, `org.firstinspires.ftc.teamcode` (found [here](https://github.com/rh-robotics/19922-CSRC/tree/master/TeamCode/src/main/java/org/firstinspires/ftc/teamcode)), is the place where you will write/paste the code for your team's robot controller App. This module is currently empty (a clean slate) but the process for adding OpModes is straightforward.
 
-# Creating your own OpModes
+# Creating Your own OpModes
 
 The easiest way to create your own OpMode is to copy a Sample OpMode and make it your own.
 
