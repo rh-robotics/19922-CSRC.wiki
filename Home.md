@@ -10,6 +10,6 @@ If what you're after isn't on display, make sure to poke around in the API docum
 
 # Stuck?
 
-<img src="https://www.startpage.com/av/proxy-image?piurl=https%3A%2F%2Fmedia1.tenor.com%2Fimages%2F3cecb20eab925609663c7aa2a3c540ea%2Ftenor.gif%3Fitemid%3D8933967&sp=1695671660T355486599474c6dd3985d12d09ebc2bdcddb7af60d2341bb77d4026005197555">
+<img src="https://i.giphy.com/media/2zoFg7OGkcS82CPK44/giphy.webp">
 
 Ask a team member for assistance! 
