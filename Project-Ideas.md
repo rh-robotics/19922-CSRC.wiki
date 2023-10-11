@@ -1,0 +1,14 @@
+# Possible Extra Projects
+- **Sovereign** Autonmous centric FTC utility library
+    - **Project Details**
+        - Possible use of roadrunner to have trajectories
+        - Sensor incorporation, feeds, use when avoiding obstacles
+        - **Package Name:** org.ironlions.sovereign
+    - **Details to Figure out:**
+        - Kotlin or not?
+- **FTCLib**
+    - **Project Details:**
+        - Inc. Panopticon (more advanced ftcdashboard)
+        - Inc. Machimate (hardware class abstraction)
+        - Inc. State Machine Controller Possibly
+- **Fork of [FTCDashboard](https://acmerobotics.github.io/ftc-dashboard/)**
