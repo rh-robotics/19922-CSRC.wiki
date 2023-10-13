@@ -12,7 +12,6 @@
 ### Diagram
 ```mermaid
 stateDiagram-v2
-    d2bb1 : Driving to Backboard (1)
     dpp : Deposit Purple Pixel
     d2bb : Driving to Backboard
     sob : Scoring on Backboard
@@ -20,8 +19,8 @@ stateDiagram-v2
     pp : Pickup Pixel
     park : Park
 
-    [*]-->d2bb1
-    d2bb1-->dpp : Arrived at Location
+    [*]-->d2bb
+    d2bb-->dpp : Arrived at Location
     dpp-->d2bb : Intake Dropped Purple
     d2bb-->sob : Arrived at Location
     sob-->d2ps : If have time & Claw Empty
