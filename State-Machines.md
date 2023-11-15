@@ -17,3 +17,17 @@ stateDiagram-v2
     park-->[*]
 
 ```
+
+## TeleOp
+```mermaid
+stateDiagram-v2
+    d2ps : Driving to Pixel Stack
+    d2bb : Driving to Backboard
+    sob : Scoring on Backboard
+
+    [*]-->d2ps
+    d2ps-->d2bb : Pixel intaked
+    d2bb-->sob : Arrived at location & Pixel in claw
+    sob-->d2ps : No pixel in claw
+    sob-->[*] : Out of time
+```
