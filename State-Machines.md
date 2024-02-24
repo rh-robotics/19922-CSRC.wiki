@@ -2,19 +2,27 @@
 ## Auton
 ```mermaid
 stateDiagram-v2
-    d2bb : Driving to Backboard
-    sob : Scoring on Backboard
+    d2dpp : Driving to Deposit Purple Pixel
+    dpp : Depositing Purple Pixel
+    d2bb : Driving to Backdrop
+    dyp : Depositing Yellow Pixel
     d2ps : Driving to Pixel Stack
-    pp : Pickup Pixel
-    park : Park
+    kps : Knocking Over Pixel Stack
+    ip : Intaking Pixels
+    dbb : Delivering Backdrop
+    p: Park
 
-    [*]-->d2bb
-    d2bb-->sob : Arrived at Location
-    sob-->d2ps : If have time & Claw Empty
-    sob-->park : If Low Time & Claw Empty
-    d2ps-->pp : Arrived at Location
-    pp-->d2bb : Pixels in intake
-    park-->[*]
+    [*]-->d2dpp
+    d2dpp-->dpp : Arrived at Location
+    dpp-->d2bb : Sensor Reads Pixel has Left Intake
+    d2bb-->dyp : Arrived at Location
+    dyp-->d2ps : Sensor Reads Pixel has Left Intake
+    d2ps-->kps : Arrived at Location
+    kps-->ip : Motors Read Movements Completed
+    ip-->d2bb : Intake has Detected Pixels OR Time Elapsed
+    d2bb-->dbb : Arrived at Location
+    dbb-->p : Sensor Reads Pixel has Left Intake
+    p-->[*]
 
 ```
 
